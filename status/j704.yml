@@ -384,11 +384,14 @@ features:
     aura: 1.0.0b23.2
     by: Claudius762
     date: '2026-12-26'
-    evidence: https://github.com/Claudius762/hardware-validation/blob/j704-secure-boot/evidence/j704/20261226-272-secure-boot-enforce.md
+    evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j704/20261226-272-secure-boot-enforce.md
     kernel: 7.3.0-1-100-ARCH
-    note: T8142/ALARM; masked stage2-commit, Limine BOOTAA64; e5c control fell back
-      (tamper inside gzipped U-Boot) — aurora-platform#215
-    state: working
+    note: T8142/ALARM; enforce chain verified on a custom-built stage2
+      (Aura v1.0.0b23 + SECBOOT=enforce) — stock stage2 1.0.0b23.2 stays
+      advisory; trial UKIs needed the aurora-platform#215 cmdline
+      workaround; e5c re-signed control inconclusive (tamper corrupts
+      gzipped U-Boot); stage2-commit masked during trials
+    state: partial
   sensors-aop:
     aura: 1.0.0b23
     by: tony-nexartis
