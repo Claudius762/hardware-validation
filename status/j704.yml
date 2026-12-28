@@ -53,6 +53,7 @@ features:
     state: working
   boot-attestation:
     aura: 1.0.0b23.2
+    by: Claudius762
     date: '2026-12-26'
     evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j704/20261226-boot-attestation.md
     issue: https://github.com/aurora-silicon/aurora-platform/issues/57
