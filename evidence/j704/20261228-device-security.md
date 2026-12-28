@@ -1,5 +1,7 @@
 # J704 (Apple MacBook Pro 14" M5, T8142) — Device Security / HSI attrs on 28 December 2026
 
+system firmware: 27.2
+
 **Working.** `fwupdmgr security --force --json` on ALARM `7.3.0-1-100-ARCH` + Aura `1.0.0b23.2`, fwupd `2.1.10-2.5` (installed for this test; daemon activated on demand).
 
 | Check | Result |
