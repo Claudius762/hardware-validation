@@ -1,5 +1,7 @@
 # J704 (Apple MacBook Pro 14" M5, T8142) — NVRAM read test on 28 December 2026
 
+system firmware: 27.2
+
 **Working** (read path). `aurora-nvram` against `/dev/mtd/by-name/nvram` (`mtd3`, 1 MiB, 4 KiB erase) on kernel `7.3.0-1-100-ARCH` + Aura `1.0.0b23.2`.
 
 | Check | Result |
