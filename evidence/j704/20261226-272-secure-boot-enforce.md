@@ -1,5 +1,7 @@
 # J704 (Apple MacBook Pro 14" M5, T8142) — 27.2 Secure Boot Enforce Chain Verification
 
+system firmware: 27.2
+
 - **Date:** 2026-12-26 (UTC)
 - **Board:** `j704` (Apple MacBook Pro (14-inch, M5, 2025), Mac17,2, T8142, os-fw `27.2`, system-fw `27.2`)
 - **Kernel:** `7.3.0-1-100-ARCH` (`linux-aurora 7.3.0.aurora1-100`, ALARM/Omarchy install, LUKS-free btrfs root)
