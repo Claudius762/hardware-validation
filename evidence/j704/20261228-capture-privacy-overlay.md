@@ -1,5 +1,7 @@
 # J704 (Apple MacBook Pro 14" M5, T8142) — capture-privacy-overlay on 28 December 2026
 
+system firmware: 27.2
+
 **Working** (core matrix). Kernel `capture_privacy` on `7.3.0-1-100-ARCH` + Aura `1.0.0b23.2`. Session is TTY (no graphical compositor) — DPMS-off revoke leg not exercised.
 
 ## Results
