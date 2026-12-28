@@ -2,7 +2,7 @@
 
 system firmware: 27.2
 
-Kernel `7.3.0-1-100-ARCH` + Aura `1.0.0b23.2`. Charger connected to the **MagSafe** port (Apple 70 W-class adapter); battery at ~70%, `Charging`, health `Good`.
+Kernel `7.3.0-1-100-ARCH` + Aura `1.0.0b23.2`. Charger: **Apple 67 W USB-C adapter (model A2518, EMC 3956) via USB-C→MagSafe 3 cable** into the MagSafe port; battery at ~70%, `Charging`, health `Good`.
 
 ## power_supply topology
 
@@ -25,6 +25,6 @@ Kernel `7.3.0-1-100-ARCH` + Aura `1.0.0b23.2`. Charger connected to the **MagSaf
 
 ## Still untested
 
-- `usb-pd` **fast-charge** mode flag — needs the charger's fast-charge contract (this adapter negotiated standard 20 V/3.26 A)
+- `usb-pd` **fast-charge** mode flag — the 67 W adapter negotiated the standard 20 V/3.26 A contract at its limit (≈65.2 W of 67 W); Apple fast charge on this machine requires the 96 W adapter, so fast-charge is **not exercisable with this charger**
 - `usb-pd` **power to devices** — needs a bus-powered/self-powered USB-C peripheral
 - `magsafe` **green LED** — needs battery near full (~57 min at current rate); amber LED already verified by o1vega on 27.2
