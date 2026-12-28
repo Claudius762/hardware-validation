@@ -1,5 +1,7 @@
 # J704 (Apple MacBook Pro 14" M5, T8142) — HDMI external display probe on 28 December 2026
 
+system firmware: 27.2
+
 Kernel `7.3.0-1-100-ARCH` + Aura `1.0.0b23.2`, apple-drm (DCP). Session is TTY — connector/mode enumeration only, no modeset performed.
 
 ## Connector state
