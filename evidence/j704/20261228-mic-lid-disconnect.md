@@ -1,5 +1,7 @@
 # J704 (Apple MacBook Pro 14" M5, T8142) — mic-lid-disconnect on 28 December 2026
 
+system firmware: 27.2
+
 **Working.** Real lid-close test (not fake uinput): `systemd-inhibit --what=handle-lid-switch` held for the window so the machine stayed awake; `parecord` captured `sgv2.mic.j704` continuously while the lid was physically closed and reopened.
 
 Environment: kernel `7.3.0-1-100-ARCH`, Aura `1.0.0b23.2`, speakerguardd-v2 `1.0.0alpha.2-48`, card `AppleJ704Mic` (aop_audio).
