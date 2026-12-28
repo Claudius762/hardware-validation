@@ -121,7 +121,7 @@ features:
     date: '2026-12-28'
     evidence: https://github.com/aurora-silicon/hardware-validation/blob/main/evidence/j704/20261228-device-security.md
     kernel: 7.3.0-1-100-ARCH
-    note: fwupd 2.1.10-2.5 fwupdmgr security --force --json: 17 HSI attrs incl.
+    note: fwupd 2.1.10-2.5 fwupdmgr security --force --json reported 17 HSI attrs incl.
       Apple.Sep=found, Apple.Stage1Manifest=found, Iommu=enabled, BootserviceVars=locked;
       BootChain/FullSecurity/Uefi.SecureBoot not-enabled = advisory default (expected)
     state: working
